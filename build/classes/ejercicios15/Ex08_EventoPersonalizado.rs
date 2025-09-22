@@ -1,0 +1,8 @@
+ejercicios15.TextoLargoListener
+TextoLargoListener
+ejercicios15.MonitorTexto
+TextoLargoEvent
+MonitorTexto
+ejercicios15.TextoLargoEvent
+ejercicios15.Ex08_EventoPersonalizado
+Ex08_EventoPersonalizado
